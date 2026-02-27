@@ -1,0 +1,15 @@
+Step1: Install application
+install using the docker compose 
+
+Step2: add users (change contaner id)
+```
+docker exec --user git -it 6d2d58c565b5 \
+  /usr/local/bin/gitea --config /data/gitea/conf/app.ini admin user create \
+  --username admin \
+  --password 'Admin@123456' \
+  --email admin@example.com \
+  --admin \
+  --must-change-password=true
+```
+
+
